@@ -2,13 +2,16 @@ Welcome to the CNP11-DENVRdrp-LifeChem wiki!
 
 This repository outlines one of several projects related to our efforts to identify a small molecular compound that binds to the Dengue virus RNA-dependent RNA polymerase (Rdrp). This specific This repository describes our efforts at identifying a possible hit molecule from the Life Chemicals diversity library. 
 
-Other repositories that are part of our DENV Rdrp campaign:
+To explore this wiki, please use the sidebar on the right.
+
+
+***
+
+
+Repositories that are part of our DENV Rdrp campaign:
 
 [DENVRdrp LifeChem set](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem)  
-[DENVRdrp Flaviset](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-Flaviset)   
-[DENVRdrp Covalent set]()   
-[DENVRdrp Green site exploration]()   
-  
+[DENVRdrp ChEMBL data mining](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-ChEMBL)  
+[DENVRdrp Covalent set]()  
+[DENVRdrp Green site exploration]()  
 
-
-To explore this wiki, please use the sidebar on the right.
