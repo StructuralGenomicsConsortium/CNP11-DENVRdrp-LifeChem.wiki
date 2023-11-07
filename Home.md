@@ -4,7 +4,7 @@ This repository outlines one of several projects related to our efforts to ident
 
 Other repositories that are part of our DENV Rdrp campaign:
 
-[DENVRdrp Flaviset]().  
+[DENVRdrp Flaviset](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-Flaviset).  
 [DENVRdrp Covalent]().  
 [DENVRdrp Green site]().  
  
