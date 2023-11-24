@@ -1,0 +1,1 @@
+Data files related to this project can be found in [here](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/tree/4bb2181b7e37c2a33cb97f72b4e61bedf69e8cd7/LifeChem%20raw%20data)
