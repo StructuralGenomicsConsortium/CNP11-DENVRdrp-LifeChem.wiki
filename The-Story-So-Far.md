@@ -54,6 +54,12 @@ The 12 compounds selected are outlined below.
   <img width="770" height="525" src="https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/assets/135242493/33cef935-6281-4a1f-84b9-fa75bd2fdc26">
 </p>  
 
+### New hit selection from HTS
+In the first round of this library, only the top 100 compounds in the HTS were considered. However in line with the standard adopted for high-throughput screens in the READDI-AViDD consortia, these results were re-analyzed to include all compounds that fulfil the criteria: > Average inhibition HTS + 3×SD. This produced a cut-off at 64% inhibition giving 870 hits for consideration. These compounds were grouped into 63 clusters based on similarity and one compound was selected from each cluster. Comparing to the original selection, 12 compounds were present in the first. Of the remaining 51, 50 were available from LifeChemicals. 
+
+These 50 compounds were screened through the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checked in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php). Non of the compounds were caught in the filters and thus were selected for purchasing.  
+ 
+
 
 
 
@@ -62,6 +68,8 @@ The 12 compounds selected are outlined below.
 * Solubility for RA-2923 is pending.  
 
 * Expansion set 1 has been purchased, delivery pending.   
+
+* Review of the HTS has generated 50 new compounds to be ordered. 
 
 
 
