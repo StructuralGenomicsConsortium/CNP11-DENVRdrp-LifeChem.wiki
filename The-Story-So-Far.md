@@ -2,27 +2,34 @@
 
 This project has reached **step 3** in the [AViDD hit confirmation cascade](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/). 
 
+In the [ongoing work section]() results pending are listed.  
 
 ***
 ## Library selection and initial hits identification
 
 ### Library and high-throughput screening
 
-For this series we ran a high-throughput screen (HTS) on a [Life Chemicals Diversity set](https://lifechemicals.com/screening-libraries/pre-plated-diversity-sets). The assay used was a DENV2 Rdrp [picogreen assay], looking at single-point % inhibition. From the HTS, 64 compounds with good % inhibition were selected and the DENV2 Rdrp IC<sub>50</sub> was determined in the picogreen assay. This generated 10 compounds with good or moderate IC<sub>50</sub> that were moved into further studies.
+For this series we ran a high-throughput screen (HTS) on a [Life Chemicals 50K Diversity library](https://lifechemicals.com/screening-libraries/pre-plated-diversity-sets). The assay used was a DENV2 Rdrp [picogreen assay], looking at single-point % inhibition. The top 100 compounds were selected and checked for assay interference (which was minimal). From these top 100 inhibitors, 64 clusters were created and one compound from each was selected and DENV2 Rdrp IC<sub>50</sub> was determined in the picogreen assay. This generated 10 compounds with good or moderate IC<sub>50</sub>.
 
 <p align="left">
-  <img width="680" height="540" src="https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/assets/135242493/4eba2418-ffb8-4d18-b6e2-78fbe0f91273">
+  <img width="720" height="400" src="https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/assets/135242493/cda255a3-0319-4c18-b325-8d032ef1446e">
 </p>  
 
-
-
-
-### Additional testing
-
+The compounds properties and IC<sub>50</sub> are summarized in this table:
 
 <p align="left">
   <img width="455" height="245" src="https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/assets/135242493/2d15eaee-9559-4e1c-afc8-fdbfbe1dfc7e">
 </p>  
+
+
+### Additional testing
+From the above compounds, the six compounds with the best IC<sub>50</sub> were moved into further studies: RA-2911, RA-2918, RA-2920, RA-2923, RA-2927, and RA-2956. 
+
+Phenotypic screening on DENV2 and DENV 4 in a [Huh7] cell assay showed none of the compounds (RA-2911, RA-2918, RA-2923, RA-2927, and RA-2956) exerted any effect despite good activity on DENV2 Rdrp. This may relate to an inability to cross the cell membrane and reach the target protein, and ways to overcome this can be explored later if the project moves further.  
+
+A gelbased assay (using similar conditions as described [here](https://doi.org/10.3390/v11040326) showed that RA-2911, RA-2920, RA-2923, RA-2927, and RA-2956 were able to block DENV Rdrp function. Only RA-2923 showed low effect on human mitochondrial RNA production; it's possible RA-2911, RA-2920, RA-2927, and RA-2956 will exhibit toxicity if taken further. Four compounds were submitted to solubility testing (RA-2911, RA-2918, RA-2920, RA-2956) and all exhibited were low or moderate solubility; again, further SAR exploration can focus on overcoming this.  
+
+
 
 
 <p align="left">
@@ -30,16 +37,31 @@ For this series we ran a high-throughput screen (HTS) on a [Life Chemicals Diver
 </p>  
 
 
-
-
-
-
-## Results and evaluation
-
 ### Expansion set 1 
+Based on the initial results, compound RA-2923 was the focus of our first expansion set; the compound exhibit good DENV2 Rdrp activity, and shows the least interaction with human mitochondrial RNA production. Solubility data is pending. 
 
-### Assay interference
+For the first expansion set we decided to purchase compounds (via MolPort) that can provide insight on what is important for binding via:
 
+* Truncation: removing separate parts of the molecule
+* Scrambled: swapping the molecules moieties around
+* Replacement: exchange subunits in the molecule
+* Elongation: making the molecule larger (keeping flexibility)
+* Conformation: locking part of the molecule through cyclisation, fixating the moieties in a specific orientation 
+
+The 12 compounds selected are outlined below.   
+
+<p align="left">
+  <img width="770" height="525" src="https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/assets/135242493/33cef935-6281-4a1f-84b9-fa75bd2fdc26">
+</p>  
+
+
+
+
+### Ongoing work
+
+* Solubility for RA-2923 is pending.  
+
+* Expansion set 1 has been purchased, delivery pending.   
 
 
 
