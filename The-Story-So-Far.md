@@ -37,7 +37,8 @@ A gelbased assay (using similar conditions as described [here](https://doi.org/1
 </p>  
 
 
-### Expansion set 1 
+### Expansion set 1
+**2023-11-02**   
 Based on the initial results, compound RA-2923 was the focus of our first expansion set; the compound exhibit good DENV2 Rdrp activity, and shows the least interaction with human mitochondrial RNA production. Solubility data is pending. 
 
 For the first expansion set we decided to purchase compounds (via MolPort) that can provide insight on what is important for binding via:
@@ -55,9 +56,10 @@ The 12 compounds selected are outlined below.
 </p>  
 
 ### New hit selection from HTS
+**2023-12-13**  
 In the first round of this library, only the top 100 compounds in the HTS were considered. However in line with the standard adopted for high-throughput screens in the READDI-AViDD consortia, these results were re-analyzed to include all compounds that fulfil the criteria: > Average inhibition HTS + 3×SD. This produced a cut-off at 64% inhibition giving 870 hits for consideration. These compounds were grouped into 63 clusters based on similarity and one compound was selected from each cluster. Comparing to the original selection, 12 compounds were present in the first. Of the remaining 51, 50 were available from LifeChemicals. 
 
-These 50 compounds were screened through the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checked in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php). Non of the compounds were caught in the filters and thus were selected for purchasing.  
+These 50 compounds were screened through the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checked in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php). Non of the compounds were caught in the filters and thus were selected for purchasing. A list of the compounds can be found [in this DataWarrior file](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/blob/9eb6b5d127d952665879aa4a9c279f2c5c6d2314/LifeChem%20raw%20data/LifeChemicals_expansion%20Dec.sdf). 
  
 
 
@@ -69,7 +71,7 @@ These 50 compounds were screened through the [STOPLIGHT](https://stoplight.mml.u
 
 * Expansion set 1 has been purchased, delivery pending.   
 
-* Review of the HTS has generated 50 new compounds to be ordered. 
+* Review of the HTS has generated 50 new compounds which have been be ordered. 
 
 
 
