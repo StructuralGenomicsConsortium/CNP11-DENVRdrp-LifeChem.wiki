@@ -62,6 +62,13 @@ In the first round of this library, only the top 100 compounds in the HTS were c
 These 50 compounds were screened through the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checked in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php). Non of the compounds were caught in the filters and thus were selected for purchasing. A list of the compounds can be found [in this DataWarrior file](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/blob/9eb6b5d127d952665879aa4a9c279f2c5c6d2314/LifeChem%20raw%20data/LifeChemicals_expansion%20Dec.sdf). 
  
 
+### Results from RA-2923 expansion
+**2024-01-26** 
+In early January the 12 compound expansion library based on RA-2923 were tested in the DENV2 picogreen assay. Unfortunately a majority of the compounds were not active. It seems the cyclopropyl is important to binding as replacing this (as in RA-9741) produced an inactive compound. Similarly, truncating the RA-2923 and removing the cyclopropyl-oxadiazole generated an inactive compound (RA-9746). It seems the methoxy-benzene moiety is less important for binding, as removing or replacing it in RA-9742, -9743, -9744 retained some activity (4-6 fold reduction in activity). 
+
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/assets/135242493/fb86dc81-f8bc-4b79-b16a-676dbd878c25)
+
 
 
 
