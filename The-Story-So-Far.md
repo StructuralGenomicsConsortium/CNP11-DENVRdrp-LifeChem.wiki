@@ -78,7 +78,7 @@ In early January the 12 compound expansion library based on RA-2923 were tested 
 
 * Expansion set 1 has been purchased, delivery pending.   
 
-* Review of the HTS has generated 50 new compounds which have been be ordered. 
+* Review of the HTS has generated 50 new compounds which have been ordered. 
 
 
 
