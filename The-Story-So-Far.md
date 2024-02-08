@@ -74,9 +74,7 @@ In early January the 12 compound expansion library based on RA-2923 were tested 
 
 ### Ongoing work
 
-* Solubility for RA-2923 is pending.  
-
-* Expansion set 1 has been purchased, delivery pending.   
+* Solubility for RA-2923 is pending.    
 
 * Review of the HTS has generated 50 new compounds which have been ordered. 
 
