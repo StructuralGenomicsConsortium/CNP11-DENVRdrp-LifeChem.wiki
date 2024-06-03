@@ -1,6 +1,6 @@
 ## Library selection and initial hits identification
 
-### Library and high-throughput screening
+### High-throughput screening and initial tests
 
 For this series we ran a high-throughput screen (HTS) on a [Life Chemicals 50K Diversity library](https://lifechemicals.com/screening-libraries/pre-plated-diversity-sets). The assay used was a DENV2 Rdrp picogreen assay, looking at [single-point % inhibition](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/blob/main/LifeChem%20raw%20data/DENV%20Rdrp%20Life%20Chem%20SS.xlsx). The top 100 compounds were selected and checked for assay interference (which was minimal). From these top 100 inhibitors, 64 clusters were created and one compound from each was selected and DENV2 Rdrp IC<sub>50</sub> was determined in the picogreen assay. This generated 10 compounds with [good or moderate IC<sub>50</sub>](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/blob/main/LifeChem%20raw%20data/DENV%20Rdrp%20Life%20Chem%20DR.xlsx).
 
@@ -12,4 +12,18 @@ The compounds properties and IC<sub>50</sub> are summarized in this table, the f
 
 <p align="left">
   <img width="455" height="245" src="https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/assets/135242493/2d15eaee-9559-4e1c-afc8-fdbfbe1dfc7e">
+</p>  
+
+
+
+### Expanded tests for initial hits
+From the above compounds, the six compounds with the best IC<sub>50</sub> were moved into further studies: RA-2911, RA-2918, RA-2920, RA-2923, RA-2927, and RA-2956. 
+
+Phenotypic screening on DENV2 and DENV 4 in a [Huh7] cell assay showed none of the compounds (RA-2911, RA-2918, RA-2923, RA-2927, and RA-2956) exerted any effect despite good activity on DENV2 Rdrp. This may relate to an inability to cross the cell membrane and reach the target protein, and ways to overcome this can be explored later if the project moves further.  
+
+A gelbased assay (using similar conditions as described [here](https://doi.org/10.3390/v11040326) showed that RA-2911, RA-2920, RA-2923, RA-2927, and RA-2956 were able to block DENV Rdrp function. Only RA-2923 showed low effect on human mitochondrial RNA production; it's possible RA-2911, RA-2920, RA-2927, and RA-2956 will exhibit toxicity if taken further. Four compounds were submitted to solubility testing (RA-2911, RA-2918, RA-2920, RA-2956) and all exhibited were low or moderate solubility; again, further SAR exploration could focus on overcoming this.  
+
+
+<p align="left">
+  <img width="560" height="245" src="https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/assets/135242493/177b3e57-73fb-46fd-a08e-96ff12b79d12">
 </p>  
