@@ -9,8 +9,6 @@
 
 ### Chemistry
 
-[[The Story So Far]]
-
 [[Initial hits]]
 
 [[First expansion]]
