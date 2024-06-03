@@ -33,4 +33,4 @@ This avenue was paused as a new selection from the HTS was done, generating [50 
 
 **May 2024**
 
-Update on expansion: 50 compounds were tested at single point in the nano-luciferase whole cell assay, 15 showed activity above 50% inhibition and the EC<sub>50</sub> and whole cell toxicity are now being determined.  
+[Update on expansion](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/wiki/New-HTS-selection): 50 compounds were tested at single point in the nano-luciferase whole cell assay, 15 showed activity above 50% inhibition and the EC<sub>50</sub> and whole cell toxicity are now being determined.  
