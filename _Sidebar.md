@@ -1,4 +1,4 @@
-### Background
+### General
 
 [[Rules of Participation]]
 
@@ -6,24 +6,17 @@
 
 [[Other repositories]]
 
+### Chemistry
+
 [[The Story So Far]]
 
-[[DENV Rdrp]]
+[[Initial hits]]
 
+[[First expansion]]
 
-### Structure-Activity Relationships
+[[New HTS selection]]
 
-[[What is Known]]
-
-[[Biological Data Not Yet Incorporated into this Wiki]]
-
-
-### Synthetic Chemistry
-[[Synthetic Chemistry Overview]]
-
-[[Surrounding Chemical Space]]
-
-[[Desirable Compounds Not Yet Synthesized]]
+[[Second Expansion]]
 
 
 ### Sources of Data
