@@ -18,7 +18,7 @@ The 12 compounds selected are outlined below.
 </p>   
 
 ### Results from RA-2923 expansion
-**2024-01-26** 
+**2024-01-26**   
 In early January the 12 compound expansion library based on RA-2923 were [tested](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/blob/main/LifeChem%20raw%20data/DENV%20Rdrp%2025%20cpnds%20DR%20Jan%2016%202024_Expansion%201_Tina%20Leisner.xlsx) in the DENV2 picogreen assay. Unfortunately a majority of the compounds were not active. It seems the cyclopropyl is important to binding as replacing this (as in RA-9741) produced an inactive compound. Similarly, truncating the RA-2923 and removing the cyclopropyl-oxadiazole generated an inactive compound (RA-9746). It seems the methoxy-benzene moiety is less important for binding, as removing or replacing it in RA-9742, -9743, -9744 retained some activity (4-6 fold reduction in activity). 
 
 
