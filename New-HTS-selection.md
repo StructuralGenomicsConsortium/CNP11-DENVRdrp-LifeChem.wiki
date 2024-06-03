@@ -7,7 +7,7 @@ These 50 compounds were screened through the [STOPLIGHT](https://stoplight.mml.u
 
 ***
 
-**2024-05-28**
+**2024-05-28**  
 The selection has been tested in nano-luciferase DENV2 and DENV4 whole cell assays, with 15 compounds showing activity above [50% inhibition](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/blob/main/LifeChem%20raw%20data/UCL0010_5_28_24_nLuc-SP_Jessica%20Smith.xlsx). EC<sub>50</sub> and whole cell cytotoxicity tests are ongoing. 
 
 
