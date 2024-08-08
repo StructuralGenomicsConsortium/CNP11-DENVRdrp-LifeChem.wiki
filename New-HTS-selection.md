@@ -11,4 +11,24 @@ These 50 compounds were screened through the [STOPLIGHT](https://stoplight.mml.u
 The selection has been tested in nano-luciferase DENV2 and DENV4 whole cell assays, with 15 compounds showing activity above [50% inhibition](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/blob/main/LifeChem%20raw%20data/UCL0010_5_28_24_nLuc-SP_Jessica%20Smith.xlsx). EC<sub>50</sub> and whole cell cytotoxicity tests are ongoing. 
 
 
+***  
+**2024-08-08**
+
+Of the 15 compounds that were taken to dose-response, 6 showed promising EC<sub>50</sub> values (<5 μM; RA-20563, -20564, -20572, -20576, -20577, -20592), and 3 compounds with EC<sub>50</sub> just above the cut-off of 5 μM (RA-20588, -20566, -20573). These we all evaluated for EC<sub>90</sub> and toxicity. One compound did not present a good therapeutic window (RA-20564), and only two compounds showed EC<sub>90</sub> <5 μM: RA-20588 and RA-20563 (as summarized [here](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/blob/main/LifeChem%20raw%20data/UCL0010_7_2_24_EC50EC90Tox_JessicaSmith.xlsx)). Given the consistently poor activity for RA-20566 and RA-20573, these were excluded as well. Aggregation was also investigated for these compounds, which RA-20563 did not pass. Three compounds of interest remain:
+
+![image](https://github.com/user-attachments/assets/2c2e546a-e794-4ca9-8751-65e68664663e)
+
+
+
+
+***
+
+Next steps:
+
+* The three promising compounds will be tested in a gelbased RdRp assay to confirm activity on RdRp.  
+* An expansion will be purchased to explore these compounds.  
+
+
+
+
 
