@@ -23,13 +23,7 @@ This project commenced in mid-2023 with a single-point screen of 50K [Life Chemi
 
 
 
-This avenue was paused as a new selection from the HTS was done, generating [50 new compounds](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/wiki/New-HTS-selection) for testing.  
+This avenue was paused as a new selection from the HTS was done, generating [50 new compounds](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/wiki/New-HTS-selection) for testing. This generated three compounds with promising antiviral activity, a good therapeutic window, and with no aggregation behavior. These are explored for RdRp activity and a SAR expansion is planned. 
 
 
-
-***
-
-
-**May 2024**
-
-[Update on expansion](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/wiki/New-HTS-selection): 50 compounds were tested at single point in the nano-luciferase whole cell assay, 15 showed activity above 50% inhibition and the EC<sub>50</sub> and whole cell toxicity are now being determined.  
+![image](https://github.com/user-attachments/assets/df962a01-1d9d-465e-b516-8cbb1387b90f)
