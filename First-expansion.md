@@ -1,4 +1,5 @@
-
+_**Please go to [Researchers involved](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Researchers-involved) for a list of researchers who contributed to this work**_  
+***  
 ## First expansion around RA-2923
 **2023-11-02**   
 Based on the initial results, compound RA-2923 was the focus of our [first expansion set](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/commit/59cd55a18d1c6c45cee178d3384e520cf49b685b); the compound exhibit good DENV2 Rdrp activity, and shows the least interaction with human mitochondrial RNA production.
