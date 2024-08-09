@@ -1,5 +1,6 @@
 ## Library selection and initial hits identification
-
+_**Please go to [Researchers involved](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Researchers-involved) for a list of researchers who contributed to this work**_  
+***
 ### High-throughput screening and initial tests
 
 For this series we ran a high-throughput screen (HTS) on a [Life Chemicals 50K Diversity library](https://lifechemicals.com/screening-libraries/pre-plated-diversity-sets). The assay used was a DENV2 Rdrp picogreen assay, looking at [single-point % inhibition](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/blob/main/LifeChem%20raw%20data/DENV%20Rdrp%20Life%20Chem%20SS.xlsx). The top 100 compounds were selected and checked for assay interference (which was minimal). From these top 100 inhibitors, 64 clusters were created and one compound from each was selected and DENV2 Rdrp IC<sub>50</sub> was determined in the picogreen assay. This generated 10 compounds with [good or moderate IC<sub>50</sub>](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/blob/main/LifeChem%20raw%20data/DENV%20Rdrp%20Life%20Chem%20DR.xlsx).
