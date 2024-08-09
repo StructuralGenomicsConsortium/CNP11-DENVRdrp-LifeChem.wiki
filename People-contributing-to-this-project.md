@@ -12,7 +12,7 @@
 
 ### Protein interaction - aggregation
 
-The picogreen assay and GCI/WaveDelta assay for the [intial selection](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits) of compounds for this project was done by **Dr Tina Leisner** in the lab of [Dr Ken Pearce](https://pharmacy.unc.edu/research/faculty-labs/pearce-lab/) at the UNC Eshelman School of Pharmacy.  
+The picogreen assay of compounds for this project was done by **Dr Tina Leisner** in the lab of [Dr Ken Pearce](https://pharmacy.unc.edu/research/faculty-labs/pearce-lab/) at the UNC Eshelman School of Pharmacy.  
 
 The picogreen assay was later moved to the labs of [SGC in Toronto](https://www.thesgc.org/scientists/groups/toronto), where it is run by **Dr Sumera Perveen**, who also performs biophysical assays (SPR) and aggregation studies.
 
