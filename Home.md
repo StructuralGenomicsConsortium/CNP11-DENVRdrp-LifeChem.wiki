@@ -23,7 +23,7 @@ This project commenced in mid-2023 with a single-point screen of 50K [Life Chemi
 
 
 
-This avenue was paused as a new selection from the HTS was done, generating [50 new compounds](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/wiki/New-HTS-selection) for testing. This generated three compounds with promising antiviral activity, a good therapeutic window, and with no aggregation behavior. These are explored for RdRp activity and a SAR expansion is planned. 
+This avenue was paused as a new selection from the HTS was done, generating [50 new compounds](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/wiki/New-HTS-selection) for testing. This generated three compounds with promising antiviral activity, a good therapeutic window, and with no aggregation behavior. Further tests showed that only one compound, RA-20572, bound the DENV2 NS5 protein in the SPR assay, but did not appear to inhibit the function of the RdRp. The poor solubility might be the cause of this lack of inhibition, although it is possible the compound is binding in the MTase part of the DENV2 NS5 protein. Both these avenues are currently be investigated and a [small expansion](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/wiki/Expansion-RA-20572) has been purchased around RA-20572.  
 
 
-![image](https://github.com/user-attachments/assets/df962a01-1d9d-465e-b516-8cbb1387b90f)
+![image](https://github.com/user-attachments/assets/1ba44ddd-c593-4076-b606-023044f109bd)
