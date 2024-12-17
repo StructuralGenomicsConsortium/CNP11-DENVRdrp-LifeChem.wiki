@@ -19,7 +19,7 @@ The picogreen assay was later moved to the labs of [SGC in Toronto](https://www.
 
 ### Antiviral activity - toxicity
 
-The antiviral activity studies are performed by **Dr Jessica Smith** in the lab of [**Dr Alec Hirsch**](https://www.ohsu.edu/hirsch-lab/meet-our-team) at the OHSU Vaccine and Gene Therapy Institute. Dr Smith also runs the Huh7-cell line toxicity tests.
+The antiviral activity studies are performed by **Dr Jessica Smith** in the lab of [Dr Alec Hirsch](https://www.ohsu.edu/hirsch-lab/meet-our-team) at the OHSU Vaccine and Gene Therapy Institute. Dr Smith also runs the Huh7-cell line toxicity tests.
 
 
 ### Additional support
