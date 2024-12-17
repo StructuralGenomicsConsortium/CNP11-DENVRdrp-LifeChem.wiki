@@ -16,6 +16,7 @@
 [[First expansion]]
 
 [[New HTS selection]]
+[[Expansion RA-20572]]
 
 
 ### Biology
