@@ -21,15 +21,27 @@ Of the 15 compounds that were taken to dose-response, 6 showed promising EC<sub>
 
 ![image](https://github.com/user-attachments/assets/2c2e546a-e794-4ca9-8751-65e68664663e)
 
+***  
+**2024-12-17**
+These compounds have been run in additional assays, including SPR using DENV2 NS5 protein (RdRp + MTase), solubility, and the gelbased assay to study inhibition of the RdRp activity on the DENV2 NS5 protein. The results are summarized below:  
 
+
+![image](https://github.com/user-attachments/assets/2138420a-0c0e-46cf-9de7-9b82261afde5)  
+
+
+Because of the lack of both inhibition and binding for RA-20576 and RA-20577, we decided to stop pursuing these as hits and to archive these series. The remaining compound, RA-20572 showed binding on SPR but no inhibition of RdRp in the gelbased assay. Further the low solubility was very poor for this compound, and could be the reason the the lack of inhibition in the gelbased assay (low-solubility compounds can perform poorly in this assay). Encouraged by the binding to NS5 on SPR for compound RA-20572 we set out to order a [small SAR library](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/wiki/Expansion-RA-20572) to investigate if improved solubility could maintain binding and allow inhibition of RdRp.  
+
+The SPR results for RA-20572 are shown here:  
+
+![image](https://github.com/user-attachments/assets/881f7195-a6b7-4e7e-9331-4b894ac4cb1f)  
+
+
+
+In addition to the small expansion, it is also possible that the compound is binding to the MTase part of the NS5 protein that is used in the assays, hence work is ongoing at one of our collaborating labs to generate an assay that can help determine MTase activity. 
 
 
 ***
-
-Next steps:
-
-* The three promising compounds will be tested in a gelbased RdRp assay to confirm activity on RdRp.  
-* An expansion will be purchased to explore these compounds.  
+  
 
 
 
