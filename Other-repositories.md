@@ -1,4 +1,4 @@
-Repositories that are part of our DENV Rdrp campaign:
+Repositories that are part of our DENV RdRp campaign:
 
 CNP9: [DENVRdrp ChEMBL - data mining](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL)  
 CNP11: [DENVRdrp LifeChem diversity set - HTS](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem)   
