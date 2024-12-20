@@ -22,14 +22,14 @@ Of the 15 compounds that were taken to dose-response, 6 showed promising EC<sub>
 ![image](https://github.com/user-attachments/assets/2c2e546a-e794-4ca9-8751-65e68664663e)
 
 ***  
-**2024-12-17**
+**2024-12-17**  
 These compounds have been run in additional assays, including SPR using DENV2 NS5 protein (RdRp + MTase), [solubility](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/blob/main/LifeChem%20raw%20data/Solubility%20Results_2024-11-11_AViDDUCL-0028_Analiza.xlsx), and the gelbased assay to study inhibition of the RdRp activity on the DENV2 NS5 protein. SPR and RdRp inhibition data only given for compounds with activity and added as appendix below. The results are summarized here:  
 
 
 ![image](https://github.com/user-attachments/assets/2138420a-0c0e-46cf-9de7-9b82261afde5)  
 
 
-Because of the lack of both inhibition and binding for RA-20576 and RA-20577, we decided to stop pursuing these as hits and to archive these series. The remaining compound, RA-20572 showed binding on SPR but no inhibition of RdRp in the gelbased assay. Further the low solubility was very poor for this compound, and could be the reason the the lack of inhibition in the gelbased assay (low-solubility compounds can perform poorly in this assay). Encouraged by the binding to NS5 on SPR for compound RA-20572 we set out to order a [small SAR library](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/wiki/Expansion-RA-20572) to investigate if improved solubility could maintain binding and allow inhibition of RdRp.  
+Because of the lack of both inhibition and binding for RA-20576 and RA-20577, we decided to stop pursuing these as hits and to archive these series. The remaining compound, RA-20572 showed binding on SPR but no inhibition of RdRp in the gelbased assay. Further the solubility was low for this compound, and could be the reason the the lack of inhibition in the gelbased assay (low-solubility compounds can perform poorly in this assay). Encouraged by the binding to NS5 on SPR for compound RA-20572 we set out to order a [small SAR library](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem/wiki/Expansion-RA-20572) to investigate if improved solubility could maintain binding and allow inhibition of RdRp.  
 
 APPENDIX - The SPR results for RA-20572 are shown here:  
 
