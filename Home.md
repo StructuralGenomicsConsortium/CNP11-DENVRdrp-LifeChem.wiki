@@ -41,4 +41,7 @@ After evaluation the compounds of the [small RA-20572 expansion](https://github.
 
 ***
 ## Project closed April 2025  
-In this project we have explored on of LifeChemicals' diversity libraries. We have been **unsuccessful **in identifying a compound that shows inhibitory effect against the DENV2 NS5 RdRp protein. We have identified a compound, RA-205450 above, that presents with decent antiviral activity, good therapeutic window, good solubility, and moderate aggregation profile. **If the viral target can be identified for this compound it is a suitable starting point for future projects.**   
+* In this project we have explored on of LifeChemicals' diversity libraries, purchasing a total of 114 compounds from the library for follow-up studies. 
+* We have pursued different avenues, but have been **unsuccessful** in identifying a compound that shows inhibitory effect against the DENV2 NS5 RdRp protein within the timeline of the project. 
+* We have identified a compound, RA-205450 above, that presents with decent antiviral activity, good therapeutic window, good solubility, and moderate aggregation profile. 
+* **If the viral target can be identified for this compound it is a suitable starting point for future projects.**   
